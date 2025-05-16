@@ -1,5 +1,3 @@
-This guide provides step-by-step instructions to configure Windows PowerShell 5.1 for use with OSDWorkspace and the PowerShell Gallery. Follow these steps to ensure your environment is ready for module installation and management. Run PowerShell as Administrator for all steps above.
-
 ## Set the Execution Policy to RemoteSigned
 
 Set the execution policy to allow running local and remote scripts:
