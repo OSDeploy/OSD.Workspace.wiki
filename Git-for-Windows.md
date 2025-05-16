@@ -1,3 +1,5 @@
+[Git for Windows](https://gitforwindows.org/)
+
 ```powershell
 Write-Host "Checking if Git is already installed..." -ForegroundColor Cyan
 $git = Get-Command git -ErrorAction SilentlyContinue
