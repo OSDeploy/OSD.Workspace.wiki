@@ -1,6 +1,6 @@
-This guide provides step-by-step instructions to configure Windows PowerShell 5.1 for use with OSDWorkspace and the PowerShell Gallery. Follow these steps to ensure your environment is ready for module installation and management.
+This guide provides step-by-step instructions to configure Windows PowerShell 5.1 for use with OSDWorkspace and the PowerShell Gallery. Follow these steps to ensure your environment is ready for module installation and management. Run PowerShell as Administrator for all steps above.
 
-## 1. Set the Execution Policy
+## Set the Execution Policy to RemoteSigned
 
 Set the execution policy to allow running local and remote scripts:
 
@@ -8,7 +8,7 @@ Set the execution policy to allow running local and remote scripts:
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine -Force
 ```
 
-## 2. Install the NuGet Package Provider
+## Install the NuGet Package Provider
 
 NuGet is required for interacting with the PowerShell Gallery and managing modules. Install it if not already present:
 
@@ -18,7 +18,7 @@ if ($(Get-PackageProvider).Name -notcontains 'NuGet') {
 }
 ```
 
-## 3. Trust the PowerShell Gallery
+## Trust the PowerShell Gallery
 
 Set the PowerShell Gallery (PSGallery) as a trusted repository to avoid confirmation prompts during module installation:
 
@@ -31,23 +31,16 @@ if ((Get-PSRepository -Name 'PSGallery').InstallationPolicy -ne 'Trusted') {
 }
 ```
 
-## 4. Install or Update Required Modules
-
-Install or update the following modules to ensure compatibility and access to the latest features:
-
-### PowerShellGet
+## Update PowerShellGet
 
 ```powershell
 Install-Module -Name PowerShellGet -Force -Scope AllUsers -AllowClobber -SkipPublisherCheck -Verbose
 ```
 
-### PackageManagement
+## Update PackageManagement
+
+This should have been updated as part of PowerShellGet, but if you encounter issues, you can run the following command to ensure it is up to date:
 
 ```powershell
 Install-Module -Name PackageManagement -Force -Scope AllUsers -AllowClobber -SkipPublisherCheck -Verbose
 ```
-
----
-**Note:**
-- Run PowerShell as Administrator for all steps above.
-- These steps are required for OSDWorkspace and other advanced module management scenarios.
