@@ -1,10 +1,27 @@
-[PowerShell Installation Guide](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5)
+## Install PowerShell 7.5
 
-OSD.Workspace was developed for use with PowerShell 7.5. Other versions of PowerShell are untested and unsupported. Since PowerShell 7.5 is required, the OSD.Workspace module will not even load on PowerShell 5.1.
+Follow the [official Microsoft installation guide](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5) for the latest instructions.
+
+To install PowerShell 7.5 using the Windows Package Manager (`winget`), run:
 
 ```powershell
-# Install PowerShell 7.5
-winget install -e --id Microsoft.PowerShell --override '/Passive ADD_EXPLORER_CONTEXT_MENU_OPENPOWERSHELL=1 ADD_FILE_CONTEXT_MENU_RUNPOWERSHELL=1 ADD_PATH=1'
+winget install -e --id Microsoft.PowerShell --override '/passive ADD_EXPLORER_CONTEXT_MENU_OPENPOWERSHELL=1 ADD_FILE_CONTEXT_MENU_RUNPOWERSHELL=1 ENABLE_PSREMOTING=1 REGISTER_MANIFEST=1 USE_MU=1 ENABLE_MU=1 ADD_PATH=1'
 ```
 
-Additionally since most DISM functions require Admin Rights to run properly, you will need to run PowerShell as an Administrator for most OSD.Workspace functions.
+## Override Switches
+
+The `--override` switch allows you to customize the installation options. The following options are available:
+
+| Option                                   | Description                                                                                         | Values         |
+|------------------------------------------|-----------------------------------------------------------------------------------------------------|----------------|
+| `ADD_EXPLORER_CONTEXT_MENU_OPENPOWERSHELL` | Add "Open PowerShell" to the context menu in Windows Explorer                                     | `1`, `0` |
+| `ADD_FILE_CONTEXT_MENU_RUNPOWERSHELL`    | Add "Run with PowerShell" to the context menu in Windows Explorer                                   | `1`, `0` |
+| `ADD_PATH`                               | Add PowerShell to the Windows PATH environment variable                                             | `1`, `0` |
+| `ENABLE_MU`                              | Opt into using Microsoft Update for Automatic Updates                                               | `1`, `0` |
+| `ENABLE_PSREMOTING`                      | Enable PowerShell remoting during installation                                                      | `1`, `0` |
+| `REGISTER_MANIFEST`                      | Register the Windows Event Logging manifest                                                         | `1`, `0` |
+| `USE_MU`                                 | Opt into updating through Microsoft Update, WSUS, or Configuration Manager                          | `1`, `0` |
+
+**Notes:**
+- `1` = Enable/Opt-in (default for most options)
+- `0` = Disable/Opt-out
