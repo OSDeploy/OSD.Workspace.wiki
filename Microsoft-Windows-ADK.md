@@ -1,12 +1,19 @@
-[Microsoft Windows ADK Installation Guide](https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install)
+## Documentation
 
-**Note**
+https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install
 
-Winget install doesn't work when I last tested this so you'll have to use the link above to download the ADK installer.
+## Download
 
-Microsoft Windows ADK is used for the Windows PE creation process and the optional components are required. These instructions are for the 24H2 version of the ADK. If you are using a different version, you may need to adjust the instructions accordingly.
+[Windows ADK 10.1.26100.2454 (December 2024)](https://go.microsoft.com/fwlink/?linkid=2289980)
+
+[Windows PE add-on for the Windows ADK 10.1.26100.2454 (December 2024)](https://go.microsoft.com/fwlink/?linkid=2289981)
+
+## Winget
+
+Winget install doesn't work when I last tested this so you'll have to use the link above to download the ADK installer, but for reference, I'll leave this last command that at one point used to work.
 
 ```powershell
+# This does not currently work, but it is left here for reference.
 winget install --id Microsoft.WindowsADK -e -v 10.1.26100.2454 --accept-source-agreements --accept-package-agreements --wait --override '/features OptionId.DeploymentTools OptionId.Documentation OptionId.ImagingAndConfigurationDesigner /quiet /ceip off /norestart'
 ```
 
