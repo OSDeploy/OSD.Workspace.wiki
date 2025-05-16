@@ -1,5 +1,3 @@
-# How to Configure Windows PowerShell 5.1
-
 This guide provides step-by-step instructions to configure Windows PowerShell 5.1 for use with OSDWorkspace and the PowerShell Gallery. Follow these steps to ensure your environment is ready for module installation and management.
 
 ## 1. Set the Execution Policy
