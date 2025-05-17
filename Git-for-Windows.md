@@ -1,37 +1,51 @@
+## Documentation
+
 [Git for Windows](https://gitforwindows.org/)
 
+## Download
+
+[Latest](https://github.com/git-for-windows/git/releases/latest)
+
+## Winget
+
+### Show all available versions
+
 ```powershell
-Write-Host "Checking if Git is already installed..." -ForegroundColor Cyan
+winget show --id Git.Git --versions
+```
+
+### Show install version
+
+```powershell
+winget show --id Git.Git
+```
+
+### Install latest version
+
+```powershell
+winget install --id Git.Git -e -h
+# --accept-source-agreements
+# --accept-package-agreements
+```
+
+## PowerShell
+
+### Test if Git is installed and set user identity
+
+```powershell
 $git = Get-Command git -ErrorAction SilentlyContinue
 if ($git) {
     $gitVersion = git --version
     Write-Host "Git is already installed: $gitVersion" -ForegroundColor Green
-    exit 0
 }
-
-Write-Host "Git is not installed. Installing Git for Windows using winget..." -ForegroundColor Yellow
-try {
-    winget install -e --id Git.Git -h
-    if ($LASTEXITCODE -eq 0) {
-        Write-Host "Git for Windows installed successfully." -ForegroundColor Green
-    } else {
-        Write-Host "Git installation may have failed. Please check the output above." -ForegroundColor Red
-        exit 1
-    }
-} catch {
-    Write-Host "An error occurred during installation: $_" -ForegroundColor Red
-    exit 1
+else {
+    Write-Host "Git is not installed." -ForegroundColor Yellow
 }
 ```
 
-```powershell
-Write-Host "Checking if Git is installed..." -ForegroundColor Cyan
-$git = Get-Command git -ErrorAction SilentlyContinue
-if (-not $git) {
-    Write-Host "Git is not installed. Please install Git before running this script." -ForegroundColor Red
-    exit 1
-}
+### Set user identity
 
+```powershell
 # Check if user.email is set
 $currentEmail = git config --global user.email
 if ([string]::IsNullOrWhiteSpace($currentEmail)) {
