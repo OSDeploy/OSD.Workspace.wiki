@@ -1,13 +1,13 @@
 # Recommended Order of Installation
 
-[Windows PowerShell 5.1](https://github.com/OSDeploy/OSD.Workspace/wiki/Windows-PowerShell-5.1)
+[[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
 
 [[Microsoft PowerShell 7|Microsoft-PowerShell-7]]
 
-[Git for Windows](.\Git-for-Windows.md)
+[[Git for Windows|Git-for-Windows]]
 
-[Microsoft Visual Studio Code](.\Microsoft-Visual-Studio-Code.md)
+[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
 
-[Microsoft Windows ADK](.\Microsoft-Windows-ADK.md)
+[[Microsoft Windows ADK|Microsoft-Windows-ADK]]
 
-[Microsoft Deployment Toolkit](.\Microsoft-Deployment-Toolkit.md)
+[[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit.md)]]
