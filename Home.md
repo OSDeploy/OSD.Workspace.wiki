@@ -2,7 +2,7 @@
 
 [Windows PowerShell 5.1](https://github.com/OSDeploy/OSD.Workspace/wiki/Windows-PowerShell-5.1)
 
-[[Microsoft-PowerShell-7|Microsoft PowerShell 7]]
+[[Microsoft PowerShell 7|Microsoft-PowerShell-7]]
 
 [Git for Windows](.\Git-for-Windows.md)
 
