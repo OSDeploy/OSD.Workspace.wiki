@@ -11,5 +11,3 @@
 [Microsoft Windows ADK](.\Microsoft-Windows-ADK.md)
 
 [Microsoft Deployment Toolkit](.\Microsoft-Deployment-Toolkit.md)
-
-Microsoft DaRT (optional)
