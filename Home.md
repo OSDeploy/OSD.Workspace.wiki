@@ -1,6 +1,6 @@
 # Recommended Order of Installation
 
-[Windows PowerShell 5.1](.\Windows-PowerShell-5.1.md)
+[Windows PowerShell 5.1](/Windows-PowerShell-5.1.md)
 
 [Microsoft PowerShell 7](.\Microsoft-PowerShell-7.md)
 
