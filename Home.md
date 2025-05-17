@@ -6,8 +6,8 @@
 
 [[Git for Windows|Git-for-Windows]]
 
-[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
+[[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
 
 [[Microsoft Windows ADK|Microsoft-Windows-ADK]]
 
-[[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit.md)]]
+[[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit]]
