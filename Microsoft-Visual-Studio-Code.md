@@ -1,5 +1,10 @@
+## Quick Setup
 
-# Visual Studio Code Installation and Setup
+```powershell
+winget install -e --id Microsoft.VisualStudioCode --override '/SILENT /mergetasks="!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"'
+```
+
+## Visual Studio Code Installation and Setup
 
 Refer to the [Visual Studio Code Setup Guide](https://code.visualstudio.com/docs/setup/windows) for official documentation and troubleshooting.
 

@@ -1,3 +1,9 @@
+## Quick Setup (from PowerShell 5.1)
+
+```powershell
+winget install -e --id Microsoft.PowerShell --override '/passive ADD_EXPLORER_CONTEXT_MENU_OPENPOWERSHELL=1 ADD_FILE_CONTEXT_MENU_RUNPOWERSHELL=1 ENABLE_PSREMOTING=1 REGISTER_MANIFEST=1 USE_MU=1 ENABLE_MU=1 ADD_PATH=1'
+```
+
 ## Install PowerShell 7.5
 
 Follow the [official Microsoft installation guide](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5) for the latest instructions.

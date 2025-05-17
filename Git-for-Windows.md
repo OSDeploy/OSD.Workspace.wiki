@@ -1,3 +1,14 @@
+## Quick Setup
+
+```powershell
+# Install Git for Windows
+winget install --id Git.Git -e -h
+
+# Set user identity
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+```
+
 ## Documentation
 
 [Git for Windows](https://gitforwindows.org/)

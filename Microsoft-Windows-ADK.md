@@ -1,3 +1,18 @@
+## Quick Setup
+
+```powershell
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2289980'
+Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adksetup.exe`" --url `"$Url`""
+Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'OptionId.DeploymentTools', 'OptionId.ImagingAndConfigurationDesigner', '/quiet', '/ceip', 'off', '/norestart' -Wait
+
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2289981'
+Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adkwinpesetup.exe`" --url `"$Url`""
+Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features', 'OptionId.WindowsPreinstallationEnvironment', '/quiet', '/ceip', 'off', '/norestart' -Wait
+
+$path = 'C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\x86\WinPE_OCs'
+New-Item -Path $path -ItemType Directory -Force | Out-Null
+```
+
 ## Documentation
 
 https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install

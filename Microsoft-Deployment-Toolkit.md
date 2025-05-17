@@ -1,3 +1,10 @@
+## Quick Setup
+
+```powershell
+# Install Microsoft Deployment Toolkit
+winget install --id Microsoft.DeploymentToolkit -e --accept-source-agreements --accept-package-agreements
+```
+
 ## Documentation
 
 https://learn.microsoft.com/en-us/intune/configmgr/mdt/
