@@ -1,4 +1,4 @@
-# Recommended Order of Installation
+# Recommended Windows 11 24H2 Configuration
 
 [[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
 
