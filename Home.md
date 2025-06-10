@@ -1,6 +1,6 @@
 # Recommended Client Configuration
 
-* Windows 11 24H2 (Pro or Enterprise recommended)
+* [[OS Client Windows 11 24H2|OS Client Windows 11 24H2]]
 
 * [[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
 
