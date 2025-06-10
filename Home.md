@@ -13,3 +13,5 @@
 * [[Microsoft Windows ADK|Microsoft-Windows-ADK]]
 
 * [[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit]]
+
+* [[Microsoft Hyper‐V|Microsoft Hyper‐V]]
