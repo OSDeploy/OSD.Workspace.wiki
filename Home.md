@@ -1,13 +1,15 @@
-# Recommended Windows 11 24H2 Configuration
+# Recommended Client Configuration
 
-[[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
+* Windows 11 24H2 (Pro or Enterprise recommended)
 
-[[Microsoft PowerShell 7|Microsoft-PowerShell-7]]
+* [[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
 
-[[Git for Windows|Git-for-Windows]]
+* [[Microsoft PowerShell 7|Microsoft-PowerShell-7]]
 
-[[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
+* [[Git for Windows|Git-for-Windows]]
 
-[[Microsoft Windows ADK|Microsoft-Windows-ADK]]
+* [[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
 
-[[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit]]
+* [[Microsoft Windows ADK|Microsoft-Windows-ADK]]
+
+* [[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit]]
