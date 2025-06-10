@@ -3,7 +3,10 @@
 ```powershell
 # Install Git for Windows
 winget install --id Git.Git -e -h
+```
 
+After installing Git, open a new PowerShell prompt so git.exe is in the Path
+```powershell
 # Set user identity
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
