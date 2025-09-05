@@ -1,3 +1,10 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: PowerShell Modules](https://youtu.be/XCraYdzhEoM?si=-y65k4oGvjB3L2rC)
+
+## Quick Setup
+
 In PowerShell 7, install the following modules from the PowerShell Gallery.
 
 ```powershell

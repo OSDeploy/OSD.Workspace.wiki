@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: PowerShell 5.1](https://youtu.be/DAZ5W9n7djk?si=jm7Gu3pnY8pMZQTu)
+
 ## Set the Execution Policy to RemoteSigned
 
 Set the execution policy to allow running local and remote scripts:

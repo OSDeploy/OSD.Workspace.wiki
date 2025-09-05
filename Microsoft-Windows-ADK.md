@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: Windows ADK](https://youtu.be/7EKRrSQiR3I?si=IYGG7YEeCYq6lTZy)
+
 ## Quick Setup
 
 ```powershell

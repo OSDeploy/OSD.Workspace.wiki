@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: Microsoft Deployment Toolkit](https://youtu.be/yIQdbqvqoxA?si=xNB-yhyy3cPbP321)
+
 ## Quick Setup
 
 ```powershell

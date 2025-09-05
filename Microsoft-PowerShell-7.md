@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: PowerShell 7](https://youtu.be/8bnh51Y-b1A?si=fzGRhDagmROhtQHx)
+
 ## Quick Setup (from PowerShell 5.1)
 
 ```powershell

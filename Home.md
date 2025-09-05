@@ -1,4 +1,8 @@
-# Recommended Client Configuration
+## Prerequisites and Recommended Client Configuration
+
+Below are Requirements and Recommendations for using the OSD.Workspace PowerShell Module.
+
+Here is an overview of these Prerequisites: [OSDWorkspace Prerequisites: Introduction](https://youtu.be/3QOzhCo0hU8?si=V-McLCxNpXB0NBvU)
 
 * [[OS Client Windows 11 24H2|OS Client Windows 11 24H2]]
 

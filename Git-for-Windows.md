@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: Git for Windows](https://youtu.be/Kfy3EVB54Ao?si=2-7U4_vaKHaGQgja)
+
 ## Quick Setup
 
 ```powershell

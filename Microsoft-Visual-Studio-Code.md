@@ -1,3 +1,8 @@
+## Walkthrough Video
+Below is a video walkthrough of the steps on this page:
+
+[OSDWorkspace Prerequisites: Visual Studio Code](https://youtu.be/IFRmV8narH0?si=oVi5wthAyp9RhHT9)
+
 ## Quick Setup
 
 ```powershell
