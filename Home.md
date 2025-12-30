@@ -14,7 +14,9 @@ Here is an overview of these Prerequisites: [OSDWorkspace Prerequisites: Introdu
 
 * [[Microsoft Visual Studio Code|Microsoft-Visual-Studio-Code]]
 
-* [[Microsoft Windows ADK|Microsoft-Windows-ADK]]
+* [[Microsoft Windows ADK 10.1.26100.2454|Microsoft-Windows-ADK-10.1.26100.2454]]
+
+* [[Microsoft Windows ADK 10.1.28000.1|Microsoft-Windows-ADK-10.1.28000.1]]
 
 * [[Microsoft Deployment Toolkit|Microsoft-Deployment-Toolkit]]
 
