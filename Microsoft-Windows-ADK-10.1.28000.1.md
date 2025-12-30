@@ -1,4 +1,4 @@
-## Version 10.1.28000.1
+## Version 10.1.28000.1 (November 2025)
 
 ## Walkthrough Video
 Below is a video walkthrough of the steps on this page:
@@ -8,11 +8,11 @@ Below is a video walkthrough of the steps on this page:
 ## Quick Setup
 
 ```powershell
-$Url = 'https://go.microsoft.com/fwlink/?linkid=2289980'
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2337875'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adksetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'OptionId.DeploymentTools', 'OptionId.ImagingAndConfigurationDesigner', '/quiet', '/ceip', 'off', '/norestart' -Wait
 
-$Url = 'https://go.microsoft.com/fwlink/?linkid=2289981'
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2337681'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adkwinpesetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features', 'OptionId.WindowsPreinstallationEnvironment', '/quiet', '/ceip', 'off', '/norestart' -Wait
 
@@ -26,9 +26,9 @@ https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install
 
 ## Download
 
-[Windows ADK 10.1.26100.2454 (December 2024)](https://go.microsoft.com/fwlink/?linkid=2289980)
+[Windows ADK 10.1.28000.1 (November 2025)](https://go.microsoft.com/fwlink/?linkid=2337875)
 
-[Windows PE add-on for the Windows ADK 10.1.26100.2454 (December 2024)](https://go.microsoft.com/fwlink/?linkid=2289981)
+[Windows PE add-on for the Windows ADK 10.1.28000.1 (November 2025)](https://go.microsoft.com/fwlink/?linkid=2337681)
 
 
 ## PowerShell
@@ -38,7 +38,7 @@ To install the Windows ADK and Windows PE add-on, you can use the following Powe
 ### Windows ADK Setup
 
 ```powershell
-$Url = 'https://go.microsoft.com/fwlink/?linkid=2289980'
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2337875'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adksetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'OptionId.DeploymentTools', 'OptionId.ImagingAndConfigurationDesigner', '/quiet', '/ceip', 'off', '/norestart' -Wait
 ```
@@ -46,7 +46,7 @@ Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'Opt
 ### Windows PE add-on for the Windows ADK Setup
 
 ```powershell
-$Url = 'https://go.microsoft.com/fwlink/?linkid=2289981'
+$Url = 'https://go.microsoft.com/fwlink/?linkid=2337681'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adkwinpesetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features', 'OptionId.WindowsPreinstallationEnvironment', '/quiet', '/ceip', 'off', '/norestart' -Wait
 ```
@@ -67,5 +67,5 @@ Winget install doesn't work when I last tested this so you'll have to use the li
 
 ```powershell
 # This does not currently work, but it is left here for reference.
-winget install --id Microsoft.WindowsADK -e -v 10.1.26100.2454 --accept-source-agreements --accept-package-agreements --wait --override '/features OptionId.DeploymentTools OptionId.Documentation OptionId.ImagingAndConfigurationDesigner /quiet /ceip off /norestart'
+winget install --id Microsoft.WindowsADK -e -v 10.1.28000.1 --accept-source-agreements --accept-package-agreements --wait --override '/features OptionId.DeploymentTools OptionId.Documentation OptionId.ImagingAndConfigurationDesigner /quiet /ceip off /norestart'
 ```

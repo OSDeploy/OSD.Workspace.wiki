@@ -1,4 +1,4 @@
-## 10.1.26100.2454
+## Version 10.1.26100.2454 (December 2024)
 New Release [[Microsoft Windows ADK 10.1.28000.1|Microsoft-Windows-ADK-10.1.28000.1]]
 
 
