@@ -18,6 +18,7 @@ Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features',
 
 $path = 'C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\x86\WinPE_OCs'
 New-Item -Path $path -ItemType Directory -Force | Out-Null
+
 ```
 
 ## Documentation
@@ -41,6 +42,7 @@ To install the Windows ADK and Windows PE add-on, you can use the following Powe
 $Url = 'https://go.microsoft.com/fwlink/?linkid=2337875'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adksetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'OptionId.DeploymentTools', 'OptionId.ImagingAndConfigurationDesigner', '/quiet', '/ceip', 'off', '/norestart' -Wait
+
 ```
 
 ### Windows PE add-on for the Windows ADK Setup
@@ -49,6 +51,7 @@ Start-Process -FilePath "$env:TEMP\adksetup.exe" -ArgumentList '/features', 'Opt
 $Url = 'https://go.microsoft.com/fwlink/?linkid=2337681'
 Invoke-Expression "& curl.exe --insecure --location --output `"$env:TEMP\adkwinpesetup.exe`" --url `"$Url`""
 Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features', 'OptionId.WindowsPreinstallationEnvironment', '/quiet', '/ceip', 'off', '/norestart' -Wait
+
 ```
 
 ## Bugfix
@@ -58,6 +61,7 @@ Start-Process -FilePath "$env:TEMP\adkwinpesetup.exe" -ArgumentList '/features',
 ```powershell
 $path = 'C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\x86\WinPE_OCs'
 New-Item -Path $path -ItemType Directory -Force | Out-Null
+
 ```
 
 
@@ -68,4 +72,5 @@ Winget install doesn't work when I last tested this so you'll have to use the li
 ```powershell
 # This does not currently work, but it is left here for reference.
 winget install --id Microsoft.WindowsADK -e -v 10.1.28000.1 --accept-source-agreements --accept-package-agreements --wait --override '/features OptionId.DeploymentTools OptionId.Documentation OptionId.ImagingAndConfigurationDesigner /quiet /ceip off /norestart'
+
 ```
