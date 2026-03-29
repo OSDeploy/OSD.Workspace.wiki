@@ -6,69 +6,127 @@ Below is a video walkthrough of the steps on this page:
 ## Quick Setup
 
 ```powershell
-# Install Git for Windows
-winget install --id Git.Git -e -h
+winget install -e -h --id Git.Git
 ```
 
-After installing Git, open a new PowerShell prompt so git.exe is in the Path and run the following commands replacing the Email and Name with your own information
+After installing Git, open a **new** PowerShell window (so `git.exe` is on the PATH) and set your global identity:
+
 ```powershell
-# Set user email
 git config --global user.email "you@example.com"
-```
-```powershell
-# Set user name
 git config --global user.name "Your Name"
 ```
 
-## Documentation
+---
 
-[Git for Windows](https://gitforwindows.org/)
+## Installing Git for Windows
 
-## Download
+Refer to the [official Git for Windows documentation](https://gitforwindows.org/) for full details.
 
-[Latest](https://github.com/git-for-windows/git/releases/latest)
+> **Current Version:** Git for Windows 2.53.0(2) — [Release Notes](https://github.com/git-for-windows/git/releases/latest)
+>
+> **Security Note:** Version 2.53.0(2) is a security fix release that addresses [CVE-2025-66413](https://github.com/git-for-windows/git/security/advisories/GHSA-hv9c-4jm9-jh3x), which could allow NTLM credential disclosure when cloning from an attacker-controlled server. Ensure you are running 2.53.0(2) or later.
 
-## Winget
+### Install using winget
 
-### Show all available versions
+**Standard installation (silent):**
+```powershell
+winget install -e -h --id Git.Git
+```
+
+**Accept agreements non-interactively:**
+```powershell
+winget install -e -h --id Git.Git --accept-source-agreements --accept-package-agreements
+```
+
+### Check available versions
 
 ```powershell
 winget show --id Git.Git --versions
 ```
 
-### Show install version
+### Check currently installed version
 
 ```powershell
 winget show --id Git.Git
 ```
 
-### Install latest version
+---
+
+## Updating Git for Windows
 
 ```powershell
-winget install --id Git.Git -e -h
-# --accept-source-agreements
-# --accept-package-agreements
+winget upgrade -e -h --id Git.Git
 ```
 
-## PowerShell
+---
 
-### Test if Git is installed and set user identity
+## Post-Installation Steps
+
+### 1. Verify the installation
+
+Open a new PowerShell window and run:
+
+```powershell
+git --version
+```
+
+Or use PowerShell to check programmatically:
 
 ```powershell
 $git = Get-Command git -ErrorAction SilentlyContinue
 if ($git) {
-    $gitVersion = git --version
-    Write-Host "Git is already installed: $gitVersion" -ForegroundColor Green
-}
-else {
-    Write-Host "Git is not installed." -ForegroundColor Yellow
+    Write-Host "Git installed: $(git --version)" -ForegroundColor Green
+} else {
+    Write-Host "Git is not installed or not on the PATH." -ForegroundColor Yellow
 }
 ```
 
-### Set user identity
+### 2. Configure your global identity
+
+Git requires a name and email address for every commit. Set these once globally:
 
 ```powershell
-# Check if user.email is set
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+```
+
+To verify your settings:
+
+```powershell
+git config --global user.email
+git config --global user.name
+```
+
+### 3. Set the default branch name
+
+To use `main` as the default branch name for new repositories (recommended):
+
+```powershell
+git config --global init.defaultBranch main
+```
+
+### 4. Configure line endings (Windows)
+
+To ensure consistent line endings on Windows:
+
+```powershell
+git config --global core.autocrlf true
+```
+
+### 5. View your full global configuration
+
+```powershell
+git config --global --list
+```
+
+---
+
+## Interactive Identity Setup Script
+
+Use this script to interactively review and update your global Git identity:
+
+```powershell
+# Check and set user.email
 $currentEmail = git config --global user.email
 if ([string]::IsNullOrWhiteSpace($currentEmail)) {
     $userEmail = Read-Host "Enter your Git email address"
@@ -84,7 +142,7 @@ if ([string]::IsNullOrWhiteSpace($currentEmail)) {
     }
 }
 
-# Check if user.name is set
+# Check and set user.name
 $currentName = git config --global user.name
 if ([string]::IsNullOrWhiteSpace($currentName)) {
     $userName = Read-Host "Enter your Git user name"
@@ -102,8 +160,18 @@ if ([string]::IsNullOrWhiteSpace($currentName)) {
 
 # Show final identity
 $finalEmail = git config --global user.email
-$finalName = git config --global user.name
-Write-Host "\nYour global Git identity is now:" -ForegroundColor Cyan
-Write-Host "  Name : $finalName" -ForegroundColor White
+$finalName  = git config --global user.name
+Write-Host "`nYour global Git identity is now:" -ForegroundColor Cyan
+Write-Host "  Name : $finalName"  -ForegroundColor White
 Write-Host "  Email: $finalEmail" -ForegroundColor White
 ```
+
+---
+
+## Additional Resources
+
+- [Git for Windows](https://gitforwindows.org/)
+- [Git for Windows Releases](https://github.com/git-for-windows/git/releases/latest)
+- [Official Git Documentation](https://git-scm.com/doc)
+- [Git Configuration Reference](https://git-scm.com/docs/git-config)
+- [GitHub Docs: Set up Git](https://docs.github.com/en/get-started/getting-started-with-git/set-up-git)
