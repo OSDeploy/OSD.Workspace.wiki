@@ -4,7 +4,7 @@ Below are Requirements and Recommendations for using the OSD.Workspace PowerShel
 
 Here is an overview of these Prerequisites: [OSDWorkspace Prerequisites: Introduction](https://youtu.be/3QOzhCo0hU8?si=V-McLCxNpXB0NBvU)
 
-* [[OS Client Windows 11 24H2|OS Client Windows 11 24H2]]
+* [[OS Client Windows 11 25H2|OS Client Windows 11 25H2]]
 
 * [[Windows PowerShell 5.1|Windows-PowerShell-5.1]]
 
